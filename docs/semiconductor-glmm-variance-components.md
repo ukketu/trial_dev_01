@@ -104,6 +104,8 @@ isSingular(fit)
 
 ### 数学的な確認方法
 
+[補足記事｜4ロットの例から行列とランクを理解する](./semiconductor-glmm-identifiability.md) では、Pythonで5通りの流品条件を比較する。
+
 ランダム効果 $j$ のデザイン行列を $Z_j$ とすると、独立なランダム切片を持つLMMの共分散行列は次のように書ける。
 
 $$
